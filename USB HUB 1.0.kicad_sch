@@ -1,0 +1,274 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "10101bbf-ca6c-408a-9f96-95852e32b629")
+	(paper "A4")
+	(title_block
+		(title "USB HUB prototype")
+		(date "2026-11-25")
+		(rev "1.0")
+		(company "tissots")
+		(comment 1 "this is a first gen usbc powered hub")
+		(comment 2 "there may be slight issue on this prototype schematic")
+	)
+	(lib_symbols)
+	(sheet
+		(at 38.227 76.454)
+		(size 60.96 38.735)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "3c3612e5-a369-4e43-a4a9-1bacc53563aa")
+		(property "Sheetname" "GL3510 1"
+			(at 38.227 75.7424 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "GL3510 1.kicad_sch"
+			(at 38.227 115.7736 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "USB HUB 1.0"
+				(path "/10101bbf-ca6c-408a-9f96-95852e32b629"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 190.5 25.4)
+		(size 56.515 82.296)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "40985c39-3ede-4b2d-b34f-c9a5d6bcaff6")
+		(property "Sheetname" "Display Port"
+			(at 190.5 24.6884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "untitled.kicad_sch"
+			(at 190.5 108.2806 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "USB HUB 1.0"
+				(path "/10101bbf-ca6c-408a-9f96-95852e32b629"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 111.887 77.724)
+		(size 69.596 31.75)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "79082a4d-3595-41d1-b886-f9c5df988769")
+		(property "Sheetname" "GL3510 2"
+			(at 111.887 77.0124 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "GL3510 2.kicad_sch"
+			(at 111.887 110.0586 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "USB HUB 1.0"
+				(path "/10101bbf-ca6c-408a-9f96-95852e32b629"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 37.719 23.622)
+		(size 60.452 48.006)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "8aacc65a-0136-4e78-aae6-b8f1a3314282")
+		(property "Sheetname" "UPSTREAM USB_C,ALTMODE & HDMI"
+			(at 37.719 22.9104 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "UPSTREAM USB_C,ALTMODE & HDMI.kicad_sch"
+			(at 37.719 72.2126 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "USB HUB 1.0"
+				(path "/10101bbf-ca6c-408a-9f96-95852e32b629"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 36.703 120.65)
+		(size 148.59 46.99)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "ccf87f36-29eb-428e-b91c-c8b46da89109")
+		(property "Sheetname" "POWER RESET AND OTHERS"
+			(at 36.703 119.9384 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "POWER RESET AND OTHERS.kicad_sch"
+			(at 36.703 168.2246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "USB HUB 1.0"
+				(path "/10101bbf-ca6c-408a-9f96-95852e32b629"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 112.649 21.59)
+		(size 69.088 49.784)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "ffe40ee6-3994-4691-b300-d7d0196cc74e")
+		(property "Sheetname" "USB2.0 + PHERIPHERALS"
+			(at 112.649 20.8784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "USB2.0 + PHERIPHERALS.kicad_sch"
+			(at 112.649 71.9586 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "USB HUB 1.0"
+				(path "/10101bbf-ca6c-408a-9f96-95852e32b629"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
