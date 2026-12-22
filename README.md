@@ -2,6 +2,8 @@
 
 A practice 4-layer PCB layout in KiCad for a multi-protocol USB-C docking station. This revision was created as a layout and signal-integrity exercise rather than a production or fabricated hardware release.
 
+![image alt](https://github.com/tissots/5GIG-USB-HUB-PROTOTYPE/blob/bdc49ff1d5343860f5df02bcaeb122070ebc9f97/USB%20HUB%201.0.png)
+
 ## Overview
 
 The board explores dense fan-out, mixed-signal floorplanning, and multi-rail power delivery across a compact peripheral footprint:
